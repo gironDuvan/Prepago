@@ -1,0 +1,35 @@
+.main-container {
+  width: 100%;
+  min-height: 80vh;
+  padding: 25px;
+  box-sizing: border-box;
+  background-color: #F4F6FA;
+}
+
+.main-header {
+  margin-bottom: 20px;
+}
+
+.main-title {
+  font-weight: 700 !important;
+  color: #25364B;
+  margin-bottom: 8px !important;
+}
+
+.main-subtitle {
+  color: #52657A;
+}
+
+.main-content {
+  width: 100%;
+}
+
+@media (max-width: 600px) {
+  .main-container {
+    padding: 12px;
+  }
+
+  .main-title {
+    font-size: 25px !important;
+  }
+}

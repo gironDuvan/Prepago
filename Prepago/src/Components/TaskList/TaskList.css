@@ -1,0 +1,239 @@
+
+.task-list-container {
+  width: 100%;
+  max-width: 850px;
+  margin: 30px auto;
+  padding: 30px;
+  box-sizing: border-box;
+  background: #171116;
+  border: 1px solid #38232f;
+  border-radius: 22px;
+  color: #f7eaf0;
+  box-shadow: 0 15px 45px rgba(0, 0, 0, 0.3);
+}
+
+.task-list-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.task-list-subtitle {
+  color: #c27a91 !important;
+  font-size: 11px !important;
+  font-weight: 700 !important;
+  letter-spacing: 3px !important;
+  margin-bottom: 10px !important;
+}
+
+.task-list-title {
+  color: #f8e9ef !important;
+  font-family: Georgia, serif !important;
+  font-size: 32px !important;
+  font-weight: 600 !important;
+}
+
+.task-list-title span {
+  color: #c05b7b;
+}
+
+.task-list-description {
+  color: #a995a0 !important;
+  font-size: 14px !important;
+  margin-top: 8px !important;
+}
+
+.task-list-counter {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 15px;
+  border: 1px solid #593448;
+  border-radius: 30px;
+  color: #d18ba2;
+  white-space: nowrap;
+}
+
+.task-list-counter .MuiSvgIcon-root {
+  font-size: 19px;
+}
+
+.task-list-counter .MuiTypography-root {
+  font-size: 13px;
+}
+
+.task-list-items {
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+}
+
+.task-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 17px;
+  background: #211920;
+  border: 1px solid #49313e;
+  border-radius: 14px;
+  transition: all 0.25s ease;
+}
+
+.task-item:hover {
+  border-color: #a65c78;
+  transform: translateY(-2px);
+}
+
+.task-checkbox {
+  color: #c27a91 !important;
+}
+
+.task-checkbox.Mui-checked {
+  color: #c16c8a !important;
+}
+
+.task-item-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.task-item-title {
+  color: #f7eaf0 !important;
+  font-size: 16px !important;
+  font-weight: 600 !important;
+  overflow-wrap: anywhere;
+}
+
+.task-item-description {
+  color: #a995a0 !important;
+  font-size: 13px !important;
+  margin-top: 5px !important;
+  overflow-wrap: anywhere;
+}
+
+.task-item-tags {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.task-category {
+  background: #392633 !important;
+  color: #e3b6c6 !important;
+  font-size: 11px !important;
+}
+
+.task-priority {
+  font-size: 11px !important;
+}
+
+.task-priority.alta {
+  background: #542735 !important;
+  color: #ffb3c4 !important;
+}
+
+.task-priority.media {
+  background: #493b2b !important;
+  color: #e9c58e !important;
+}
+
+.task-priority.baja {
+  background: #293d36 !important;
+  color: #a7d4bc !important;
+}
+
+.task-status {
+  color: #a995a0 !important;
+  font-size: 11px !important;
+}
+
+.task-delete-button {
+  color: #b67b91 !important;
+  transition: all 0.2s ease !important;
+}
+
+.task-delete-button:hover {
+  color: #ff829d !important;
+  background: rgba(255, 100, 140, 0.1) !important;
+}
+
+.task-item.completed {
+  opacity: 0.65;
+  background: #1b171c;
+}
+
+.task-item.completed .task-item-title {
+  text-decoration: line-through;
+  color: #a995a0 !important;
+}
+
+.task-list-empty {
+  padding: 55px 20px;
+  text-align: center;
+  background: #211920;
+  border: 1px dashed #593448;
+  border-radius: 16px;
+}
+
+.empty-icon {
+  color: #bd6684;
+  font-size: 38px !important;
+  margin-bottom: 15px;
+}
+
+.empty-title {
+  color: #f3dce5 !important;
+  font-family: Georgia, serif !important;
+  font-size: 21px !important;
+}
+
+.empty-description {
+  max-width: 350px;
+  margin: 10px auto 0 !important;
+  color: #a995a0 !important;
+  font-size: 13px !important;
+  line-height: 1.7 !important;
+}
+
+.task-list-loading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+  padding: 60px;
+  color: #cda5b5;
+}
+
+.task-list-error {
+  color: #ff9eaf !important;
+  margin-bottom: 15px !important;
+}
+
+@media (max-width: 600px) {
+  .task-list-container {
+    padding: 20px 15px;
+    margin: 15px auto;
+  }
+
+  .task-list-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .task-list-title {
+    font-size: 27px !important;
+  }
+
+  .task-item {
+    padding: 12px 8px;
+    gap: 5px;
+  }
+
+  .task-item-title {
+    font-size: 14px !important;
+  }
+}
